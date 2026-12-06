@@ -36,3 +36,24 @@ Simulated assignments do not represent professional employment or actual insuran
 ## Project Status
 
 Initial development.
+
+## Case Studies
+
+| ID | Case Study | Department |
+|---|---|---|
+| UW-001 | [Commercial Property Submission Review](assignments/underwriting/uw-001-submission-review/) | Underwriting |
+
+Each case study includes a business request, source materials, professional deliverables and documented validation.
+
+## Project Resources
+
+- [Simulated insurer profile](company/company-profile.md)
+- [Project design](docs/project-design.md)
+- [Assignment standards](docs/assignment-standards.md)
+- [Assignment conventions](docs/assignment-conventions.md)
+
+## Quality Assurance
+
+The project incorporates reproducible validation checks, reconciliation, business rule verification and qualitative review.
+
+Assumptions, limitations and AI assistance are documented within individual case studies.
