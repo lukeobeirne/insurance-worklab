@@ -1,0 +1,8 @@
+﻿policy_id,named_insured,property_address,province,effective_date,expiry_date,broker,deductible
+CP-101,Example Office Services,301 Simulation Way - Vancouver,BC,2026-01-01,2027-01-01,Example Pacific Brokers,2500
+CP-102,Example Food Market,302 Simulation Way - Richmond,BC,2026-02-01,2027-02-01,Example Coastal Brokers,5000
+CP-103,Example Print Services,303 Simulation Way - Burnaby,BC,2025-12-01,2026-12-01,Example Pacific Brokers,2500
+CP-104,Example Furniture Warehouse,304 Simulation Way - Surrey,BC,2026-03-01,2027-03-01,Example Interior Brokers,5000
+CP-105,Example Clothing Retail,305 Simulation Way - North Vancouver,BC,2026-04-01,2027-04-01,Example Coastal Brokers,2500
+CP-106,Example Equipment Supplies,306 Simulation Way - Burnaby,BC,2026-05-01,2027-05-01,Example Pacific Brokers,5000
+CP-107,Example Homeware Retail,307 Simulation Way - Vancouver,BC,2026-06-01,2027-06-01,Example Coastal Brokers,2500

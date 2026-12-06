@@ -1,0 +1,10 @@
+﻿notification_id,damage_photographs,incident_report,repair_estimate,mitigation_invoices,fire_police_report
+FNOL-001,Received,Received,Received,Not applicable,Not applicable
+FNOL-002,Received,Outstanding,Outstanding,Outstanding,Not applicable
+FNOL-003,Received,Received,Received,Not applicable,Not applicable
+FNOL-004,Received,Received,Outstanding,Outstanding,Outstanding
+FNOL-005,Received,Received,Not applicable,Not applicable,Outstanding
+FNOL-006,Outstanding,Outstanding,Outstanding,Not applicable,Not applicable
+FNOL-007,Received,Received,Received,Not applicable,Not applicable
+FNOL-008,Received,Received,Received,Not applicable,Not applicable
+FNOL-009,Not applicable,Received,Not applicable,Not applicable,Received

@@ -1,0 +1,10 @@
+﻿notification_id,incident_reference,policy_id,reported_insured,loss_location,loss_date,reported_date,loss_type,incident_description,reporter_contact,safety_concern,ongoing_damage,premises_unusable,business_interruption,estimated_loss
+FNOL-001,INC-101,CP-101,Example Office Services,301 Simulation Way - Vancouver,2026-12-03,2026-12-04,Water damage,Contained pipe leak damaged office flooring,office@example.invalid,No,No,No,None,12000
+FNOL-002,INC-102,CP-102,Example Food Market,302 Simulation Way - Richmond,2026-12-06,2026-12-06,Water damage,Active water ingress affecting trading area,market@example.invalid,No,Yes,Yes,Significant,75000
+FNOL-003,INC-103,CP-103,Example Print Services,303 Simulation Way - Burnaby,2026-12-01,2026-12-02,Wind damage,Wind damaged exterior signage,print@example.invalid,No,No,No,None,8000
+FNOL-004,INC-104,CP-104,Example Furniture Warehouse,304 Simulation Way - Surrey,2026-12-05,2026-12-06,Fire damage,Further notification of fire with reported safety concerns,warehouse@example.invalid,Yes,No,Yes,Significant,120000
+FNOL-005,INC-105,CP-999,Example Electronics Retail,399 Simulation Way - Vancouver,2026-12-04,2026-12-05,Theft,Stock reported stolen during break-in,electronics@example.invalid,No,No,No,None,18000
+FNOL-006,INC-106,CP-105,Example Clothing Retail,305 Simulation Way - North Vancouver,2026-12-05,2026-12-06,Water damage,Reported water damage with limited incident details,,Unknown,Unknown,No,Unknown,
+FNOL-007,INC-107,CP-106,Example Equipment Supplies,306 Simulation Way - Burnaby,2026-12-03,2026-12-04,Wind damage,Roof damage following wind event,equipment@example.invalid,No,No,No,None,50000
+FNOL-008,INC-108,CP-107,Example Homeware Distribution,308 Simulation Way - Vancouver,2026-12-04,2026-12-05,Impact damage,Vehicle damaged exterior wall,homeware@example.invalid,No,No,No,None,22000
+FNOL-009,INC-109,CP-101,Example Office Services,301 Simulation Way - Vancouver,2026-11-28,2026-12-06,Theft,Additional notification of stolen office equipment,office@example.invalid,No,No,No,None,6000

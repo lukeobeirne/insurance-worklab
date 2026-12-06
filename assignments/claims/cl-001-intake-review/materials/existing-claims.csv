@@ -1,0 +1,3 @@
+﻿claim_id,incident_reference,policy_id,loss_date,loss_location,loss_type,claim_status
+CLM-101,INC-104,CP-104,2026-12-05,304 Simulation Way - Surrey,Fire damage,Open
+CLM-102,INC-090,CP-101,2026-11-28,301 Simulation Way - Vancouver,Theft,Open
