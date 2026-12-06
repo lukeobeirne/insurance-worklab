@@ -1,0 +1,11 @@
+﻿request_id,policy_id,request_date,requested_effective_date,requesting_broker,change_type,existing_value,proposed_value,annual_premium_adjustment,premium_adjustment_source,supporting_information_status
+END-001,CP-201,2026-12-06,2026-12-06,Example Pacific Brokers,mailing_address,401 Simulation Way - Vancouver,501 Simulation Way - Vancouver,0,Administrative rule,Complete
+END-002,CP-202,2026-12-06,2027-01-01,Example Coastal Brokers,tiv,1000000,1250000,1200,Rating system,Complete
+END-003,CP-203,2026-12-06,2027-01-01,Example Coastal Brokers,tiv,1500000,1200000,-900,Rating system,Complete
+END-004,CP-204,2026-12-06,2026-12-01,Example Pacific Brokers,contact_email,legal@example.invalid,legaladmin@example.invalid,0,Administrative rule,Complete
+END-005,CP-205,2026-12-06,2026-12-15,Example Interior Brokers,mailing_address,405 Simulation Way - Surrey,505 Simulation Way - Surrey,0,Administrative rule,Complete
+END-006,CP-206,2026-12-06,2027-01-01,Example Interior Brokers,deductible,5000,10000,-500,Rating system,Complete
+END-007,CP-207,2026-12-06,2027-01-01,Example Coastal Brokers,tiv,900000,1100000,,Not provided,Complete
+END-008,CP-208,2026-12-06,2027-01-01,Example Pacific Brokers,tiv,650000,800000,600,Rating system,Complete
+END-009,CP-201,2026-12-06,2026-12-06,Example Coastal Brokers,contact_email,accounting@example.invalid,accountsadmin@example.invalid,0,Administrative rule,Complete
+END-010,CP-207,2026-12-06,2027-02-01,Example Coastal Brokers,property_address,407 Simulation Way - North Vancouver,607 Simulation Way - North Vancouver,350,Rating system,Incomplete

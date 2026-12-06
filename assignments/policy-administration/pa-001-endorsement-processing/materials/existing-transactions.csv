@@ -1,0 +1,3 @@
+﻿transaction_id,original_request_id,policy_id,change_type,effective_date,existing_value,proposed_value,annual_premium_adjustment,transaction_status
+TRN-001,END-090,CP-206,deductible,2027-01-01,5000,10000,-500,Approved pending effective date
+TRN-002,END-091,CP-202,contact_email,2026-11-01,oldhardware@example.invalid,hardware@example.invalid,0,Issued

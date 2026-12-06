@@ -1,0 +1,9 @@
+﻿policy_id,named_insured,broker,effective_date,expiry_date,mailing_address,property_address,contact_email,occupancy,tiv,deductible,annual_premium
+CP-201,Example Accounting Services,Example Pacific Brokers,2026-07-01,2027-07-01,401 Simulation Way - Vancouver,401 Simulation Way - Vancouver,accounting@example.invalid,Professional office,800000,2500,4000
+CP-202,Example Hardware Retail,Example Coastal Brokers,2026-09-01,2027-09-01,402 Simulation Way - Burnaby,402 Simulation Way - Burnaby,hardware@example.invalid,General retail,1000000,5000,6500
+CP-203,Example Furniture Supplies,Example Coastal Brokers,2026-08-01,2027-08-01,403 Simulation Way - Richmond,403 Simulation Way - Richmond,furniture@example.invalid,General retail,1500000,5000,8500
+CP-204,Example Legal Services,Example Pacific Brokers,2026-06-01,2027-06-01,404 Simulation Way - Vancouver,404 Simulation Way - Vancouver,legal@example.invalid,Professional office,750000,2500,3500
+CP-205,Example Office Supplies,Example Interior Brokers,2025-12-15,2026-12-15,405 Simulation Way - Surrey,405 Simulation Way - Surrey,office@example.invalid,General retail,600000,2500,3200
+CP-206,Example Equipment Warehouse,Example Interior Brokers,2026-10-01,2027-10-01,406 Simulation Way - Surrey,406 Simulation Way - Surrey,equipment@example.invalid,Low-hazard warehouse,1800000,5000,10000
+CP-207,Example Clothing Retail,Example Coastal Brokers,2026-05-01,2027-05-01,407 Simulation Way - North Vancouver,407 Simulation Way - North Vancouver,clothing@example.invalid,General retail,900000,2500,4800
+CP-208,Example Consulting Services,Example Pacific Brokers,2026-04-01,2027-04-01,408 Simulation Way - Burnaby,408 Simulation Way - Burnaby,consulting@example.invalid,Professional office,700000,2500,3800
