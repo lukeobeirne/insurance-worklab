@@ -1,0 +1,5 @@
+﻿claim_id,policy_id,loss_date,incurred_claim_cost,loss_description
+CLM-001,POL-003,2024-06-15,18000,Escape of water
+CLM-002,POL-004,2023-09-12,40000,Water damage
+CLM-003,POL-004,2025-11-08,25000,Fire damage
+CLM-004,POL-006,2024-03-21,8000,Wind damage

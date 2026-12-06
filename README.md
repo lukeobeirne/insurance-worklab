@@ -42,6 +42,7 @@ Initial development.
 | ID | Case Study | Department |
 |---|---|---|
 | UW-001 | [Commercial Property Submission Review](assignments/underwriting/uw-001-submission-review/) | Underwriting |
+| UW-002 | [Commercial Property Renewal Review](assignments/underwriting/uw-002-renewal-review/) | Underwriting |
 
 Each case study includes a business request, source materials, professional deliverables and documented validation.
 
