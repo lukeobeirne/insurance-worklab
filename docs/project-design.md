@@ -26,8 +26,7 @@ These areas may be addressed in separate portfolio projects.
 
 - company/: Simulated insurer profile, products, guidelines and procedures.
 - data/: Shared synthetic insurance datasets.
-- assignments/: Workplace scenarios, instructions and source materials.
-- completed-work/: Completed assignments and professional deliverables.
+- assignments/: Workplace scenarios, source materials, completed deliverables and assessments.
 - docs/: Project standards and supporting documentation.
 
 Directories will be introduced only when required.
