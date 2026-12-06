@@ -1,0 +1,7 @@
+department,work_type,sla_days
+Underwriting,New business submission review,5
+Underwriting,Renewal review,5
+Claims,Claims intake,1
+Claims,Documentation review,3
+Policy Administration,Administrative endorsement,3
+Policy Administration,Risk-related endorsement review,5

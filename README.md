@@ -45,6 +45,7 @@ Initial development.
 | UW-002 | [Commercial Property Renewal Review](assignments/underwriting/uw-002-renewal-review/) | Underwriting |
 | CL-001 | [Claims Intake and Documentation Review](assignments/claims/cl-001-intake-review/) | Claims |
 | PA-001 | [Policy Endorsement Processing](assignments/policy-administration/pa-001-endorsement-processing/) | Policy Administration |
+| OP-001 | [Operational Work Queue and Service Performance](assignments/operations/op-001-service-performance/) | Operations |
 
 Each case study includes a business request, source materials, professional deliverables and documented validation.
 

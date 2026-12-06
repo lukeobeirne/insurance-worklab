@@ -1,0 +1,91 @@
+work_item_id,department,work_type,received_date,completion_date,status,priority
+WRK-001,Underwriting,New business submission review,2026-10-28,2026-11-03,Completed,High
+WRK-002,Underwriting,New business submission review,2026-10-30,2026-11-02,Completed,Routine
+WRK-003,Underwriting,New business submission review,2026-11-01,2026-11-06,Completed,Routine
+WRK-004,Underwriting,New business submission review,2026-11-03,2026-11-06,Completed,High
+WRK-005,Underwriting,New business submission review,2026-11-06,2026-11-13,Completed,Routine
+WRK-006,Underwriting,New business submission review,2026-11-09,2026-11-13,Completed,Routine
+WRK-007,Underwriting,New business submission review,2026-11-12,2026-11-17,Completed,High
+WRK-008,Underwriting,New business submission review,2026-11-16,2026-11-25,Completed,Routine
+WRK-009,Underwriting,New business submission review,2026-11-20,2026-11-23,Completed,Routine
+WRK-010,Underwriting,New business submission review,2026-11-25,2026-11-30,Completed,High
+WRK-011,Underwriting,New business submission review,2026-10-25,,Awaiting Information,High
+WRK-012,Underwriting,New business submission review,2026-11-16,,Awaiting Information,Routine
+WRK-013,Underwriting,New business submission review,2026-11-24,,Awaiting Internal Approval,High
+WRK-014,Underwriting,New business submission review,2026-11-25,,In Progress,Routine
+WRK-015,Underwriting,New business submission review,2026-11-27,,New,Routine
+WRK-016,Underwriting,Renewal review,2026-10-27,2026-11-01,Completed,High
+WRK-017,Underwriting,Renewal review,2026-10-29,2026-11-02,Completed,Routine
+WRK-018,Underwriting,Renewal review,2026-11-02,2026-11-05,Completed,Routine
+WRK-019,Underwriting,Renewal review,2026-11-05,2026-11-10,Completed,High
+WRK-020,Underwriting,Renewal review,2026-11-08,2026-11-14,Completed,Routine
+WRK-021,Underwriting,Renewal review,2026-11-11,2026-11-13,Completed,Routine
+WRK-022,Underwriting,Renewal review,2026-11-14,2026-11-18,Completed,High
+WRK-023,Underwriting,Renewal review,2026-11-17,2026-11-22,Completed,Routine
+WRK-024,Underwriting,Renewal review,2026-11-19,2026-11-22,Completed,Routine
+WRK-025,Underwriting,Renewal review,2026-11-22,2026-11-28,Completed,High
+WRK-026,Underwriting,Renewal review,2026-11-27,2026-11-29,Completed,Routine
+WRK-027,Underwriting,Renewal review,2026-11-20,,Awaiting Information,High
+WRK-028,Underwriting,Renewal review,2026-11-26,,In Progress,Routine
+WRK-029,Underwriting,Renewal review,2026-11-30,,New,Routine
+WRK-030,Claims,Claims intake,2026-10-31,2026-11-01,Completed,Urgent
+WRK-031,Claims,Claims intake,2026-11-01,2026-11-01,Completed,Routine
+WRK-032,Claims,Claims intake,2026-11-03,2026-11-04,Completed,Routine
+WRK-033,Claims,Claims intake,2026-11-05,2026-11-07,Completed,High
+WRK-034,Claims,Claims intake,2026-11-07,2026-11-07,Completed,Urgent
+WRK-035,Claims,Claims intake,2026-11-09,2026-11-10,Completed,Routine
+WRK-036,Claims,Claims intake,2026-11-11,2026-11-12,Completed,High
+WRK-037,Claims,Claims intake,2026-11-14,2026-11-17,Completed,Routine
+WRK-038,Claims,Claims intake,2026-11-17,2026-11-17,Completed,Urgent
+WRK-039,Claims,Claims intake,2026-11-21,2026-11-22,Completed,High
+WRK-040,Claims,Claims intake,2026-11-26,2026-11-27,Completed,Routine
+WRK-041,Claims,Claims intake,2026-11-30,2026-11-30,Completed,Routine
+WRK-042,Claims,Claims intake,2026-11-23,,Awaiting Information,Urgent
+WRK-043,Claims,Claims intake,2026-11-28,,In Progress,High
+WRK-044,Claims,Claims intake,2026-11-29,,New,Urgent
+WRK-045,Claims,Claims intake,2026-11-30,,New,Routine
+WRK-046,Claims,Documentation review,2026-10-26,2026-11-02,Completed,High
+WRK-047,Claims,Documentation review,2026-10-30,2026-11-03,Completed,Routine
+WRK-048,Claims,Documentation review,2026-11-02,2026-11-04,Completed,Routine
+WRK-049,Claims,Documentation review,2026-11-06,2026-11-09,Completed,High
+WRK-050,Claims,Documentation review,2026-11-10,2026-11-17,Completed,Routine
+WRK-051,Claims,Documentation review,2026-11-14,2026-11-18,Completed,Routine
+WRK-052,Claims,Documentation review,2026-11-20,2026-11-23,Completed,High
+WRK-053,Claims,Documentation review,2026-11-26,2026-11-30,Completed,Routine
+WRK-054,Claims,Documentation review,2026-10-22,,Awaiting Information,High
+WRK-055,Claims,Documentation review,2026-11-05,,Awaiting Information,Routine
+WRK-056,Claims,Documentation review,2026-11-14,,Awaiting Internal Approval,High
+WRK-057,Claims,Documentation review,2026-11-21,,Awaiting Information,Routine
+WRK-058,Claims,Documentation review,2026-11-26,,Awaiting Information,Routine
+WRK-059,Claims,Documentation review,2026-11-28,,In Progress,High
+WRK-060,Claims,Documentation review,2026-11-30,,New,Routine
+WRK-061,Policy Administration,Administrative endorsement,2026-10-28,2026-11-01,Completed,High
+WRK-062,Policy Administration,Administrative endorsement,2026-10-30,2026-11-01,Completed,Routine
+WRK-063,Policy Administration,Administrative endorsement,2026-11-01,2026-11-01,Completed,Routine
+WRK-064,Policy Administration,Administrative endorsement,2026-11-04,2026-11-07,Completed,High
+WRK-065,Policy Administration,Administrative endorsement,2026-11-07,2026-11-09,Completed,Routine
+WRK-066,Policy Administration,Administrative endorsement,2026-11-09,2026-11-13,Completed,Routine
+WRK-067,Policy Administration,Administrative endorsement,2026-11-12,2026-11-13,Completed,High
+WRK-068,Policy Administration,Administrative endorsement,2026-11-15,2026-11-18,Completed,Routine
+WRK-069,Policy Administration,Administrative endorsement,2026-11-19,2026-11-21,Completed,Routine
+WRK-070,Policy Administration,Administrative endorsement,2026-11-22,2026-11-25,Completed,High
+WRK-071,Policy Administration,Administrative endorsement,2026-11-26,2026-11-27,Completed,Routine
+WRK-072,Policy Administration,Administrative endorsement,2026-11-29,2026-11-30,Completed,Routine
+WRK-073,Policy Administration,Administrative endorsement,2026-11-26,,Awaiting Information,Routine
+WRK-074,Policy Administration,Administrative endorsement,2026-11-30,,New,Routine
+WRK-075,Policy Administration,Risk-related endorsement review,2026-10-24,2026-11-02,Completed,High
+WRK-076,Policy Administration,Risk-related endorsement review,2026-10-29,2026-11-03,Completed,Routine
+WRK-077,Policy Administration,Risk-related endorsement review,2026-11-02,2026-11-09,Completed,Routine
+WRK-078,Policy Administration,Risk-related endorsement review,2026-11-05,2026-11-09,Completed,High
+WRK-079,Policy Administration,Risk-related endorsement review,2026-11-09,2026-11-15,Completed,Routine
+WRK-080,Policy Administration,Risk-related endorsement review,2026-11-13,2026-11-18,Completed,Routine
+WRK-081,Policy Administration,Risk-related endorsement review,2026-11-18,2026-11-28,Completed,High
+WRK-082,Policy Administration,Risk-related endorsement review,2026-11-23,2026-11-29,Completed,Routine
+WRK-083,Policy Administration,Risk-related endorsement review,2026-10-20,,Awaiting Internal Approval,High
+WRK-084,Policy Administration,Risk-related endorsement review,2026-10-29,,Awaiting Information,High
+WRK-085,Policy Administration,Risk-related endorsement review,2026-11-06,,Awaiting Internal Approval,Routine
+WRK-086,Policy Administration,Risk-related endorsement review,2026-11-13,,Awaiting Internal Approval,High
+WRK-087,Policy Administration,Risk-related endorsement review,2026-11-20,,Awaiting Information,Routine
+WRK-088,Policy Administration,Risk-related endorsement review,2026-11-23,,Awaiting Internal Approval,Routine
+WRK-089,Policy Administration,Risk-related endorsement review,2026-11-25,,In Progress,High
+WRK-090,Policy Administration,Risk-related endorsement review,2026-11-29,,New,Routine
